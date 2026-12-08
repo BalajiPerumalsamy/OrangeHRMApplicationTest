@@ -23,7 +23,7 @@ public class BaseClass
     public Properties properties;
     public void navigateToApplication()
     {
-        String filePath="C://Users//ELCOT//IdeaProjects//Selenium_Maven//src//main//resources//Input_Data";
+        String filePath="C:\\Users\\user\\IdeaProjects\\OrangeHRMApplicationTest\\src\\main\\resources\\Input_Data";
         properties=new Properties();
 
         try
